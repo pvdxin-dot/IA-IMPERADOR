@@ -1,0 +1,79 @@
+Imperium AI — corpus didático em português
+
+A inteligência artificial é uma área da computação que estuda sistemas capazes
+de realizar tarefas que normalmente exigem habilidades humanas, como reconhecer
+padrões, classificar informações e produzir linguagem. Um programa não se torna
+inteligente apenas por ter muitas linhas de código. É importante compreender
+os dados, os objetivos e os limites do sistema.
+
+Um modelo de linguagem aprende relações entre partes de um texto. Durante o
+treinamento, ele recebe uma sequência de caracteres e tenta prever qual caractere
+vem em seguida. Quando erra, um algoritmo calcula como ajustar os parâmetros
+internos da rede neural. Esse processo é repetido muitas vezes.
+
+Uma rede neural é formada por unidades matemáticas organizadas em camadas.
+Os parâmetros são números que mudam durante o treinamento. O modelo não guarda
+uma lista de respostas prontas para cada pergunta. Em vez disso, aprende padrões
+estatísticos presentes nos exemplos que recebeu.
+
+A linguagem escrita possui estrutura. Palavras são formadas por letras, frases
+são formadas por palavras e textos organizam frases em ideias. Pontuação, espaços
+e acentos também carregam informação. Um tokenizer transforma partes do texto
+em identificadores numéricos que podem ser processados por uma rede neural.
+
+O Transformer é uma arquitetura de rede neural que utiliza mecanismos de atenção.
+A atenção permite que o modelo combine informações de diferentes posições de
+uma sequência. Em um modelo causal, cada posição só pode consultar posições
+anteriores e a própria posição. Assim, o modelo aprende a prever o próximo item
+sem olhar para o futuro.
+
+A matemática é uma ferramenta importante para compreender aprendizado de máquina.
+Álgebra descreve operações com números e variáveis. Estatística ajuda a estudar
+dados e incerteza. Cálculo explica como pequenas mudanças nos parâmetros afetam
+uma função. A descida do gradiente usa essas informações para reduzir o erro
+do modelo durante o treinamento.
+
+Programar é dividir um problema em partes menores. Primeiro identificamos a
+entrada e a saída esperada. Depois escolhemos estruturas de dados e operações.
+Testes ajudam a descobrir erros. Um bom projeto deve ser compreensível, organizado
+e documentado para que outras pessoas possam estudar e melhorar o código.
+
+A astronomia estuda os corpos celestes e os fenômenos do universo. Estrelas
+produzem energia por processos físicos em seu interior. Planetas orbitam estrelas,
+e luas naturais orbitam planetas. Observar o céu permite formular perguntas,
+comparar evidências e construir explicações sobre o cosmos.
+
+A água participa de muitos processos naturais. Ela evapora com o aquecimento,
+forma vapor, condensa em gotículas e pode retornar à superfície como chuva.
+Esse ciclo conecta oceanos, atmosfera, rios, lagos e seres vivos. Estudar sistemas
+naturais exige observar relações e mudanças ao longo do tempo.
+
+O conhecimento científico é construído com observações, hipóteses, experiências
+e revisão. Uma explicação deve ser comparada com evidências. Quando novos dados
+aparecem, ideias podem ser corrigidas. Admitir limites e incertezas faz parte
+de uma investigação cuidadosa.
+
+O Imperium AI é um projeto de aprendizagem. Seu primeiro objetivo é construir
+um modelo pequeno, entender como os dados são transformados em números e observar
+como uma rede neural ajusta seus parâmetros. O projeto deve crescer gradualmente,
+com testes simples, documentação e melhorias verificáveis.
+
+Uma resposta gerada por um modelo pequeno pode conter repetições, erros e frases
+incompletas. Isso não significa que o programa esteja quebrado. Significa que
+o modelo ainda tem poucos dados, poucos parâmetros ou treinamento insuficiente.
+A qualidade depende da arquitetura, dos exemplos, do processo de treinamento
+e de uma avaliação honesta.
+
+Ao estudar programação, é útil mudar uma coisa de cada vez. Execute o programa,
+observe o resultado e compare com o que esperava. Leia a mensagem de erro com
+atenção. Procure entender a causa antes de copiar uma solução. Aprender o motivo
+de cada etapa é mais valioso do que apenas fazer o código funcionar.
+
+A tecnologia pode ajudar pessoas a pesquisar, criar, organizar informações e
+resolver problemas. Também exige responsabilidade: devemos respeitar a privacidade,
+verificar informações importantes e evitar apresentar uma previsão automática
+como se fosse um fato confirmado.
+
+Imperium significa uma ideia de construção e organização para este laboratório.
+O nome não altera a matemática do modelo. O que define seu funcionamento são
+as instruções do programa, os dados utilizados e os parâmetros aprendidos.
